@@ -3,10 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Endereço</title>
     <script src="script.js"></script>
 </head>
 <body>
-    
+    <h1>Formulário de Endereço</h1>
+    <form>
+        <label>CEP</label><br>
+        <input type="text" id="cep" required placeholder="Insira o CEP"></input><br><br>
+        <label>Logradouro</label><br>
+        <input type="text" id="logradouro" required placeholder="Insira o logradouro"></input><br><br>
+        <label>Número</label><br>
+        <input type="text" id="numero" required placeholder="Insira o número"></input><br><br>
+        <label>Unidade Federativa (UF)</label><br>
+        <input type="text" id="uf" maxlength="2" required placeholder="Insira a UF"></input><br><br>
+        <label>Complemento</label><br>
+        <input type="text" id="complemento" placeholder="Insira o complemento"></input><br><br>
+        <button type="submit">Enviar</button>
+    </form>
 </body>
 </html>
