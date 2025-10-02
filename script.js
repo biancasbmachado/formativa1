@@ -24,6 +24,11 @@ form.addEventListener("submit",function(e) {
     alert("A UF deve conter exatamente 2 letras maiúsculas.");
     return;
     }
+    console.log("CEP:", cep.value);
+    console.log("Logradouro:", logradouro.value);
+    console.log("Número:", numero.value);
+    console.log("UF:", uf.value);
+    alert("Formulário enviado com sucesso!")
 });
 
 cep.addEventListener("input",function(e){
